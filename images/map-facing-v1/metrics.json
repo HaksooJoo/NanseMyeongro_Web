@@ -1,0 +1,106 @@
+{
+  "gate": {
+    "SE": {
+      "width": 480,
+      "height": 336,
+      "ratio": 0.7,
+      "base": 0.88
+    },
+    "SW": {
+      "width": 480,
+      "height": 336,
+      "ratio": 0.7,
+      "base": 0.88
+    },
+    "NW": {
+      "width": 480,
+      "height": 352,
+      "ratio": 0.733333,
+      "base": 0.88
+    },
+    "NE": {
+      "width": 480,
+      "height": 352,
+      "ratio": 0.733333,
+      "base": 0.88
+    }
+  },
+  "supply": {
+    "SE": {
+      "width": 480,
+      "height": 321,
+      "ratio": 0.66875,
+      "base": 0.88
+    },
+    "SW": {
+      "width": 480,
+      "height": 321,
+      "ratio": 0.66875,
+      "base": 0.88
+    },
+    "NW": {
+      "width": 480,
+      "height": 302,
+      "ratio": 0.629167,
+      "base": 0.88
+    },
+    "NE": {
+      "width": 480,
+      "height": 302,
+      "ratio": 0.629167,
+      "base": 0.88
+    }
+  },
+  "camp": {
+    "SE": {
+      "width": 480,
+      "height": 356,
+      "ratio": 0.741667,
+      "base": 0.88
+    },
+    "SW": {
+      "width": 480,
+      "height": 356,
+      "ratio": 0.741667,
+      "base": 0.88
+    },
+    "NW": {
+      "width": 480,
+      "height": 352,
+      "ratio": 0.733333,
+      "base": 0.88
+    },
+    "NE": {
+      "width": 480,
+      "height": 352,
+      "ratio": 0.733333,
+      "base": 0.88
+    }
+  },
+  "wharf": {
+    "SE": {
+      "width": 480,
+      "height": 340,
+      "ratio": 0.708333,
+      "base": 0.88
+    },
+    "SW": {
+      "width": 480,
+      "height": 340,
+      "ratio": 0.708333,
+      "base": 0.88
+    },
+    "NW": {
+      "width": 480,
+      "height": 345,
+      "ratio": 0.71875,
+      "base": 0.88
+    },
+    "NE": {
+      "width": 480,
+      "height": 345,
+      "ratio": 0.71875,
+      "base": 0.88
+    }
+  }
+}

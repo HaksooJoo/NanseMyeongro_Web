@@ -1,0 +1,82 @@
+{
+  "small": {
+    "width": 465,
+    "height": 245,
+    "ratio": 0.526882,
+    "base": 0.88,
+    "sourceCell": [
+      0,
+      0
+    ]
+  },
+  "medium": {
+    "width": 480,
+    "height": 242,
+    "ratio": 0.504167,
+    "base": 0.88,
+    "sourceCell": [
+      1,
+      0
+    ]
+  },
+  "large": {
+    "width": 480,
+    "height": 272,
+    "ratio": 0.566667,
+    "base": 0.88,
+    "sourceCell": [
+      0,
+      1
+    ]
+  },
+  "capital": {
+    "width": 480,
+    "height": 278,
+    "ratio": 0.579167,
+    "base": 0.88,
+    "sourceCell": [
+      1,
+      1
+    ]
+  },
+  "gate": {
+    "width": 480,
+    "height": 336,
+    "ratio": 0.7,
+    "base": 0.88,
+    "sourceCell": [
+      0,
+      0
+    ]
+  },
+  "supply": {
+    "width": 480,
+    "height": 321,
+    "ratio": 0.66875,
+    "base": 0.88,
+    "sourceCell": [
+      1,
+      0
+    ]
+  },
+  "camp": {
+    "width": 480,
+    "height": 356,
+    "ratio": 0.741667,
+    "base": 0.88,
+    "sourceCell": [
+      0,
+      1
+    ]
+  },
+  "wharf": {
+    "width": 480,
+    "height": 340,
+    "ratio": 0.708333,
+    "base": 0.88,
+    "sourceCell": [
+      1,
+      1
+    ]
+  }
+}

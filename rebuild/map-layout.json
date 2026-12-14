@@ -1,0 +1,5175 @@
+{
+  "mapLayoutVersion": "M1.7.1",
+  "masterSha256": "02622fcea2dcdae72305fecb7b869ddde11617d0b8845451c100c88ced16ca4a",
+  "nodes": {
+    "C001": {
+      "id": "C001",
+      "name": "낙양",
+      "kind": "CITY",
+      "aliases": [
+        "낙양(雒陽)",
+        "하남윤(河南尹)",
+        "낙양"
+      ],
+      "render_x": 2560,
+      "render_y": 880,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "사예",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C002": {
+      "id": "C002",
+      "name": "장안",
+      "kind": "CITY",
+      "aliases": [
+        "장안(長安)",
+        "경조윤(京兆尹)",
+        "장안"
+      ],
+      "render_x": 2240,
+      "render_y": 838,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "사예",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C003": {
+      "id": "C003",
+      "name": "홍농",
+      "kind": "CITY",
+      "aliases": [
+        "홍농(弘農)",
+        "홍농군(弘農郡)",
+        "홍농"
+      ],
+      "render_x": 2388,
+      "render_y": 850,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "사예",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C004": {
+      "id": "C004",
+      "name": "하내",
+      "kind": "CITY",
+      "aliases": [
+        "회(懷)",
+        "하내군(河內郡)",
+        "회"
+      ],
+      "render_x": 2620,
+      "render_y": 760,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "사예",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C005": {
+      "id": "C005",
+      "name": "하동",
+      "kind": "CITY",
+      "aliases": [
+        "안읍(安邑)",
+        "하동군(河東郡)",
+        "안읍"
+      ],
+      "render_x": 2416,
+      "render_y": 774,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "사예",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C006": {
+      "id": "C006",
+      "name": "허창",
+      "kind": "CITY",
+      "aliases": [
+        "허(許)",
+        "영천군(潁川郡)",
+        "허현",
+        "許縣"
+      ],
+      "render_x": 2700,
+      "render_y": 976,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "예주",
+      "label_offset_x": 0,
+      "label_offset_y": 56,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C007": {
+      "id": "C007",
+      "name": "여남",
+      "kind": "CITY",
+      "aliases": [
+        "평여(平輿)",
+        "여남군(汝南郡)",
+        "평여"
+      ],
+      "render_x": 2832,
+      "render_y": 1110,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "예주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C008": {
+      "id": "C008",
+      "name": "진",
+      "kind": "CITY",
+      "aliases": [
+        "진(陳)",
+        "진국(陳國)",
+        "진"
+      ],
+      "render_x": 2840,
+      "render_y": 1026,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "예주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C009": {
+      "id": "C009",
+      "name": "초",
+      "kind": "CITY",
+      "aliases": [
+        "초(譙)",
+        "패국(沛國)",
+        "초"
+      ],
+      "render_x": 2960,
+      "render_y": 1010,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "예주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C010": {
+      "id": "C010",
+      "name": "수양",
+      "kind": "CITY",
+      "aliases": [
+        "수양(睢陽)",
+        "양국(梁國)",
+        "수양"
+      ],
+      "render_x": 2948,
+      "render_y": 930,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "예주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C011": {
+      "id": "C011",
+      "name": "업",
+      "kind": "CITY",
+      "aliases": [
+        "업(鄴)",
+        "위군(魏郡)",
+        "업"
+      ],
+      "render_x": 2800,
+      "render_y": 708,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C012": {
+      "id": "C012",
+      "name": "신도",
+      "kind": "CITY",
+      "aliases": [
+        "신도(信都)",
+        "안평국(安平國)",
+        "신도"
+      ],
+      "render_x": 2848,
+      "render_y": 588,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 35,
+      "label_offset_y": 32,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C013": {
+      "id": "C013",
+      "name": "남피",
+      "kind": "CITY",
+      "aliases": [
+        "남피(南皮)",
+        "발해군(勃海郡)",
+        "남피"
+      ],
+      "render_x": 3000,
+      "render_y": 530,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C014": {
+      "id": "C014",
+      "name": "거록",
+      "kind": "CITY",
+      "aliases": [
+        "영도(廮陶)",
+        "거록군(鉅鹿郡)",
+        "영도"
+      ],
+      "render_x": 2746,
+      "render_y": 580,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": -40,
+      "label_offset_y": 60,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C015": {
+      "id": "C015",
+      "name": "상산",
+      "kind": "CITY",
+      "aliases": [
+        "원씨(元氏)",
+        "상산국(常山國)",
+        "원씨"
+      ],
+      "render_x": 2690,
+      "render_y": 562,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C016": {
+      "id": "C016",
+      "name": "중산",
+      "kind": "CITY",
+      "aliases": [
+        "노노(盧奴)",
+        "중산국(中山國)",
+        "노노"
+      ],
+      "render_x": 2770,
+      "render_y": 468,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C017": {
+      "id": "C017",
+      "name": "하간",
+      "kind": "CITY",
+      "aliases": [
+        "낙성(樂成)",
+        "하간국(河間國)",
+        "낙성"
+      ],
+      "render_x": 2920,
+      "render_y": 500,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "기주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C018": {
+      "id": "C018",
+      "name": "진류",
+      "kind": "CITY",
+      "aliases": [
+        "진류(陳留)",
+        "진류군(陳留郡)",
+        "진류"
+      ],
+      "render_x": 2780,
+      "render_y": 886,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C019": {
+      "id": "C019",
+      "name": "복양",
+      "kind": "CITY",
+      "aliases": [
+        "복양(濮陽)",
+        "동군(東郡)",
+        "복양"
+      ],
+      "render_x": 2872,
+      "render_y": 762,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C020": {
+      "id": "C020",
+      "name": "창읍",
+      "kind": "CITY",
+      "aliases": [
+        "창읍(昌邑)",
+        "산양군(山陽郡)",
+        "창읍"
+      ],
+      "render_x": 3024,
+      "render_y": 868,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": 35,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C021": {
+      "id": "C021",
+      "name": "제북",
+      "kind": "CITY",
+      "aliases": [
+        "노(盧)",
+        "제북국(濟北國)",
+        "노"
+      ],
+      "render_x": 3060,
+      "render_y": 722,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C022": {
+      "id": "C022",
+      "name": "정도",
+      "kind": "CITY",
+      "aliases": [
+        "정도(定陶)",
+        "제음군(濟陰郡)",
+        "정도"
+      ],
+      "render_x": 2960,
+      "render_y": 876,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": -30,
+      "label_offset_y": 64,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C023": {
+      "id": "C023",
+      "name": "태산",
+      "kind": "CITY",
+      "aliases": [
+        "봉고(奉高)",
+        "태산군(泰山郡)",
+        "봉고"
+      ],
+      "render_x": 3120,
+      "render_y": 810,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "연주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C024": {
+      "id": "C024",
+      "name": "임치",
+      "kind": "CITY",
+      "aliases": [
+        "임치(臨淄)",
+        "제국(齊國)",
+        "임치"
+      ],
+      "render_x": 3220,
+      "render_y": 754,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "청주",
+      "label_offset_x": -35,
+      "label_offset_y": 62,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C025": {
+      "id": "C025",
+      "name": "북해",
+      "kind": "CITY",
+      "aliases": [
+        "극(劇)",
+        "북해국(北海國)",
+        "북해",
+        "北海",
+        "극"
+      ],
+      "render_x": 3256,
+      "render_y": 692,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "청주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C026": {
+      "id": "C026",
+      "name": "동래",
+      "kind": "CITY",
+      "aliases": [
+        "황(黃)",
+        "동래군(東萊郡)",
+        "황"
+      ],
+      "render_x": 3360,
+      "render_y": 642,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "청주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C027": {
+      "id": "C027",
+      "name": "평원",
+      "kind": "CITY",
+      "aliases": [
+        "평원(平原)",
+        "평원군(平原郡)",
+        "평원"
+      ],
+      "render_x": 3030,
+      "render_y": 652,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "청주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C028": {
+      "id": "C028",
+      "name": "제남",
+      "kind": "CITY",
+      "aliases": [
+        "동평릉(東平陵)",
+        "제남국(濟南國)",
+        "동평릉"
+      ],
+      "render_x": 3180,
+      "render_y": 746,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "청주",
+      "label_offset_x": 18,
+      "label_offset_y": 30,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C029": {
+      "id": "C029",
+      "name": "팽성",
+      "kind": "CITY",
+      "aliases": [
+        "팽성(彭城)",
+        "팽성국(彭城國)",
+        "서주",
+        "팽성"
+      ],
+      "render_x": 3100,
+      "render_y": 1000,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "서주",
+      "label_offset_x": -35,
+      "label_offset_y": 56,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C030": {
+      "id": "C030",
+      "name": "하비",
+      "kind": "CITY",
+      "aliases": [
+        "하비(下邳)",
+        "하비국(下邳國)",
+        "하비"
+      ],
+      "render_x": 3220,
+      "render_y": 1008,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "서주",
+      "label_offset_x": 30,
+      "label_offset_y": 80,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C031": {
+      "id": "C031",
+      "name": "광릉",
+      "kind": "CITY",
+      "aliases": [
+        "광릉(廣陵)",
+        "광릉군(廣陵郡)",
+        "광릉"
+      ],
+      "render_x": 3200,
+      "render_y": 1160,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "서주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C032": {
+      "id": "C032",
+      "name": "낭야",
+      "kind": "CITY",
+      "aliases": [
+        "개양(開陽)",
+        "낭야국(琅邪國)",
+        "개양"
+      ],
+      "render_x": 3176,
+      "render_y": 894,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "서주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C033": {
+      "id": "C033",
+      "name": "동해",
+      "kind": "CITY",
+      "aliases": [
+        "담(郯)",
+        "동해군(東海郡)",
+        "담"
+      ],
+      "render_x": 3200,
+      "render_y": 948,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "서주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C034": {
+      "id": "C034",
+      "name": "양양",
+      "kind": "CITY",
+      "aliases": [
+        "양양(襄陽)",
+        "남군(南郡)",
+        "양양"
+      ],
+      "render_x": 2570,
+      "render_y": 1128,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C035": {
+      "id": "C035",
+      "name": "완",
+      "kind": "CITY",
+      "aliases": [
+        "완(宛)",
+        "남양군(南陽郡)",
+        "완"
+      ],
+      "render_x": 2600,
+      "render_y": 1026,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C036": {
+      "id": "C036",
+      "name": "강릉",
+      "kind": "CITY",
+      "aliases": [
+        "강릉(江陵)",
+        "남군(南郡)",
+        "강릉"
+      ],
+      "render_x": 2520,
+      "render_y": 1286,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C037": {
+      "id": "C037",
+      "name": "강하",
+      "kind": "CITY",
+      "aliases": [
+        "서릉(西陵)",
+        "강하군(江夏郡)",
+        "강하",
+        "江夏",
+        "서릉(강하군)",
+        "서릉"
+      ],
+      "render_x": 2824,
+      "render_y": 1232,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 45,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C038": {
+      "id": "C038",
+      "name": "장사",
+      "kind": "CITY",
+      "aliases": [
+        "임상(臨湘)",
+        "장사군(長沙郡)",
+        "장사",
+        "長沙",
+        "임상"
+      ],
+      "render_x": 2594,
+      "render_y": 1620,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C039": {
+      "id": "C039",
+      "name": "무릉",
+      "kind": "CITY",
+      "aliases": [
+        "임원(臨沅)",
+        "무릉군(武陵郡)",
+        "임원"
+      ],
+      "render_x": 2440,
+      "render_y": 1470,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C040": {
+      "id": "C040",
+      "name": "영릉",
+      "kind": "CITY",
+      "aliases": [
+        "천릉(泉陵)",
+        "영릉군(零陵郡)",
+        "천릉"
+      ],
+      "render_x": 2420,
+      "render_y": 1740,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C041": {
+      "id": "C041",
+      "name": "계양",
+      "kind": "CITY",
+      "aliases": [
+        "침(郴)",
+        "계양군(桂陽郡)",
+        "침"
+      ],
+      "render_x": 2640,
+      "render_y": 1800,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "형주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C042": {
+      "id": "C042",
+      "name": "수춘",
+      "kind": "CITY",
+      "aliases": [
+        "수춘(壽春)",
+        "구강군(九江郡)",
+        "수춘"
+      ],
+      "render_x": 3030,
+      "render_y": 1154,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C043": {
+      "id": "C043",
+      "name": "합비",
+      "kind": "CITY",
+      "aliases": [
+        "합비(合肥)",
+        "구강군(九江郡)",
+        "합비"
+      ],
+      "render_x": 3080,
+      "render_y": 1244,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C044": {
+      "id": "C044",
+      "name": "여강",
+      "kind": "CITY",
+      "aliases": [
+        "환(皖)",
+        "여강군(廬江郡)",
+        "여강",
+        "廬江",
+        "환"
+      ],
+      "render_x": 3000,
+      "render_y": 1344,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C045": {
+      "id": "C045",
+      "name": "단양",
+      "kind": "CITY",
+      "aliases": [
+        "완릉(宛陵)",
+        "단양군(丹陽郡)",
+        "완릉"
+      ],
+      "render_x": 3280,
+      "render_y": 1414,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C046": {
+      "id": "C046",
+      "name": "건업",
+      "kind": "CITY",
+      "aliases": [
+        "말릉(秣陵)",
+        "단양군(丹陽郡)",
+        "건업",
+        "建業",
+        "건강",
+        "말릉"
+      ],
+      "render_x": 3292,
+      "render_y": 1346,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C047": {
+      "id": "C047",
+      "name": "오",
+      "kind": "CITY",
+      "aliases": [
+        "오(吳)",
+        "오군(吳郡)",
+        "오"
+      ],
+      "render_x": 3440,
+      "render_y": 1400,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C048": {
+      "id": "C048",
+      "name": "회계",
+      "kind": "CITY",
+      "aliases": [
+        "산음(山陰)",
+        "회계군(會稽郡)",
+        "회계",
+        "會稽",
+        "산음"
+      ],
+      "render_x": 3400,
+      "render_y": 1520,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C049": {
+      "id": "C049",
+      "name": "예장",
+      "kind": "CITY",
+      "aliases": [
+        "남창(南昌)",
+        "예장군(豫章郡)",
+        "남창"
+      ],
+      "render_x": 2860,
+      "render_y": 1580,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "양주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C050": {
+      "id": "C050",
+      "name": "성도",
+      "kind": "CITY",
+      "aliases": [
+        "성도(成都)",
+        "촉군(蜀郡)",
+        "성도"
+      ],
+      "render_x": 1724,
+      "render_y": 1252,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": -35,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C051": {
+      "id": "C051",
+      "name": "자동",
+      "kind": "CITY",
+      "aliases": [
+        "재동(梓潼)",
+        "광한군(廣漢郡)",
+        "재동"
+      ],
+      "render_x": 1830,
+      "render_y": 1164,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C052": {
+      "id": "C052",
+      "name": "한중",
+      "kind": "CITY",
+      "aliases": [
+        "남정(南鄭)",
+        "한중군(漢中郡)",
+        "한중",
+        "漢中",
+        "남정"
+      ],
+      "render_x": 2048,
+      "render_y": 1080,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C053": {
+      "id": "C053",
+      "name": "강주",
+      "kind": "CITY",
+      "aliases": [
+        "강주(江州)",
+        "파군(巴郡)",
+        "강주"
+      ],
+      "render_x": 1920,
+      "render_y": 1474,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C054": {
+      "id": "C054",
+      "name": "광한",
+      "kind": "CITY",
+      "aliases": [
+        "낙현(雒縣)",
+        "광한군(廣漢郡)",
+        "낙현"
+      ],
+      "render_x": 1760,
+      "render_y": 1208,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 20,
+      "label_offset_y": 32,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C055": {
+      "id": "C055",
+      "name": "건위",
+      "kind": "CITY",
+      "aliases": [
+        "무양(武陽)",
+        "건위군(犍為郡)",
+        "무양"
+      ],
+      "render_x": 1684,
+      "render_y": 1326,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C056": {
+      "id": "C056",
+      "name": "건녕",
+      "kind": "CITY",
+      "aliases": [
+        "전지(滇池)",
+        "익주군(益州郡)",
+        "전지"
+      ],
+      "render_x": 1530,
+      "render_y": 1810,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C057": {
+      "id": "C057",
+      "name": "영창",
+      "kind": "CITY",
+      "aliases": [
+        "불위(不韋)",
+        "영창군(永昌郡)",
+        "불위"
+      ],
+      "render_x": 1140,
+      "render_y": 1774,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "익주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C058": {
+      "id": "C058",
+      "name": "무위",
+      "kind": "CITY",
+      "aliases": [
+        "고장(姑臧)",
+        "무위군(武威郡)",
+        "무위",
+        "武威",
+        "고장"
+      ],
+      "render_x": 1730,
+      "render_y": 376,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C059": {
+      "id": "C059",
+      "name": "금성",
+      "kind": "CITY",
+      "aliases": [
+        "윤오(允吾)",
+        "금성군(金城郡)",
+        "윤오"
+      ],
+      "render_x": 1820,
+      "render_y": 638,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C060": {
+      "id": "C060",
+      "name": "농서",
+      "kind": "CITY",
+      "aliases": [
+        "적도(狄道)",
+        "농서군(隴西郡)",
+        "적도"
+      ],
+      "render_x": 1914,
+      "render_y": 754,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C061": {
+      "id": "C061",
+      "name": "천수",
+      "kind": "CITY",
+      "aliases": [
+        "기(冀)",
+        "한양군(漢陽郡)",
+        "기"
+      ],
+      "render_x": 2044,
+      "render_y": 852,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C062": {
+      "id": "C062",
+      "name": "안정",
+      "kind": "CITY",
+      "aliases": [
+        "임경(臨涇)",
+        "안정군(安定郡)",
+        "임경"
+      ],
+      "render_x": 2160,
+      "render_y": 660,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C063": {
+      "id": "C063",
+      "name": "무도",
+      "kind": "CITY",
+      "aliases": [
+        "하변(下辯)",
+        "무도군(武都郡)",
+        "하변"
+      ],
+      "render_x": 1978,
+      "render_y": 946,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "량주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C064": {
+      "id": "C064",
+      "name": "진양",
+      "kind": "CITY",
+      "aliases": [
+        "진양(晉陽)",
+        "태원군(太原郡)",
+        "진양"
+      ],
+      "render_x": 2480,
+      "render_y": 572,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "병주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C065": {
+      "id": "C065",
+      "name": "상당",
+      "kind": "CITY",
+      "aliases": [
+        "장자(長子)",
+        "상당군(上黨郡)",
+        "상당",
+        "上黨",
+        "장자"
+      ],
+      "render_x": 2560,
+      "render_y": 740,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "병주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C066": {
+      "id": "C066",
+      "name": "안문",
+      "kind": "CITY",
+      "aliases": [
+        "음관(陰館)",
+        "안문군(雁門郡)",
+        "음관"
+      ],
+      "render_x": 2410,
+      "render_y": 430,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "병주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C067": {
+      "id": "C067",
+      "name": "서하",
+      "kind": "CITY",
+      "aliases": [
+        "이석(離石)",
+        "서하군(西河郡)",
+        "이석"
+      ],
+      "render_x": 2336,
+      "render_y": 628,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "병주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C068": {
+      "id": "C068",
+      "name": "오원",
+      "kind": "CITY",
+      "aliases": [
+        "임융(臨戎)",
+        "삭방군(朔方郡)",
+        "임융"
+      ],
+      "render_x": 2100,
+      "render_y": 338,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "병주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C069": {
+      "id": "C069",
+      "name": "계",
+      "kind": "CITY",
+      "aliases": [
+        "계(薊)",
+        "광양군(廣陽郡)",
+        "계"
+      ],
+      "render_x": 2940,
+      "render_y": 336,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C070": {
+      "id": "C070",
+      "name": "탁",
+      "kind": "CITY",
+      "aliases": [
+        "탁(涿)",
+        "탁군(涿郡)",
+        "탁"
+      ],
+      "render_x": 2850,
+      "render_y": 412,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C071": {
+      "id": "C071",
+      "name": "어양",
+      "kind": "CITY",
+      "aliases": [
+        "어양(漁陽)",
+        "어양군(漁陽郡)",
+        "어양"
+      ],
+      "render_x": 3020,
+      "render_y": 264,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C072": {
+      "id": "C072",
+      "name": "북평",
+      "kind": "CITY",
+      "aliases": [
+        "토은(土垠)",
+        "우북평군(右北平郡)",
+        "북평",
+        "우북평",
+        "右北平",
+        "토은"
+      ],
+      "render_x": 3140,
+      "render_y": 366,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 60,
+      "locked": true,
+      "anchor": true,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C073": {
+      "id": "C073",
+      "name": "요서",
+      "kind": "CITY",
+      "aliases": [
+        "양락(陽樂)",
+        "요서군(遼西郡)",
+        "양락"
+      ],
+      "render_x": 3400,
+      "render_y": 286,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C074": {
+      "id": "C074",
+      "name": "요동",
+      "kind": "CITY",
+      "aliases": [
+        "양평(襄平)",
+        "요동군(遼東郡)",
+        "양평"
+      ],
+      "render_x": 3660,
+      "render_y": 328,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "유주",
+      "label_offset_x": 0,
+      "label_offset_y": 50,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C075": {
+      "id": "C075",
+      "name": "남해",
+      "kind": "CITY",
+      "aliases": [
+        "번우(番禺)",
+        "남해군(南海郡)",
+        "번우"
+      ],
+      "render_x": 2740,
+      "render_y": 2002,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "교지",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C076": {
+      "id": "C076",
+      "name": "창오",
+      "kind": "CITY",
+      "aliases": [
+        "광신(廣信)",
+        "창오군(蒼梧郡)",
+        "광신"
+      ],
+      "render_x": 2404,
+      "render_y": 1960,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "교지",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C077": {
+      "id": "C077",
+      "name": "교지",
+      "kind": "CITY",
+      "aliases": [
+        "용편(龍編)",
+        "교지군(交趾郡)",
+        "용편"
+      ],
+      "render_x": 1878,
+      "render_y": 2120,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "교지",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C078": {
+      "id": "C078",
+      "name": "합포",
+      "kind": "CITY",
+      "aliases": [
+        "합포(合浦)",
+        "합포군(合浦郡)",
+        "합포"
+      ],
+      "render_x": 2200,
+      "render_y": 2088,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "교지",
+      "label_offset_x": 0,
+      "label_offset_y": 46,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "C079": {
+      "id": "C079",
+      "name": "일남",
+      "kind": "CITY",
+      "aliases": [
+        "서권(西捲)",
+        "일남군(日南郡)",
+        "서권"
+      ],
+      "render_x": 1800,
+      "render_y": 2272,
+      "render_status": "FINAL_VERIFIED",
+      "region_key": "교지",
+      "label_offset_x": 0,
+      "label_offset_y": -40,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-06T00:00:00Z",
+      "review_note": "M1.7.0 확정 도시명 및 표시좌표 적용. 논리좌표 유지."
+    },
+    "S001": {
+      "id": "S001",
+      "name": "함곡관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "함곡관(函谷關)",
+        "홍농-낙양"
+      ],
+      "render_x": 2430,
+      "render_y": 836,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "관중 동부 황하 남안과 홍농-낙양 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S002": {
+      "id": "S002",
+      "name": "동관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "동관(潼關)",
+        "장안-홍농"
+      ],
+      "render_x": 2310,
+      "render_y": 818,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "위수-황하 합류권 관중 동단 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S003": {
+      "id": "S003",
+      "name": "무관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "무관(武關)",
+        "장안-남양"
+      ],
+      "render_x": 2396,
+      "render_y": 946,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "장안 동남쪽 진령 산길 출입구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S004": {
+      "id": "S004",
+      "name": "맹진",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "맹진(孟津)",
+        "낙양-황하북안"
+      ],
+      "render_x": 2566,
+      "render_y": 798,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "낙양 북쪽 황하 도하지점; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S005": {
+      "id": "S005",
+      "name": "호뢰",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "호뢰(虎牢)",
+        "낙양-진류"
+      ],
+      "render_x": 2660,
+      "render_y": 822,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "낙양 동쪽 황하 남안 협로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S006": {
+      "id": "S006",
+      "name": "산조",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "산조(酸棗)",
+        "진류-복양권"
+      ],
+      "render_x": 2814,
+      "render_y": 832,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "진류 북동쪽 황하 남안 평야; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S007": {
+      "id": "S007",
+      "name": "노양",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "노양(魯陽)",
+        "완-허권"
+      ],
+      "render_x": 2588,
+      "render_y": 986,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "완 북쪽 남양분지 입구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S008": {
+      "id": "S008",
+      "name": "양인",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "양인(陽人)",
+        "낙양-노양"
+      ],
+      "render_x": 2580,
+      "render_y": 940,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "낙양 남쪽 분지와 완 방향 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S009": {
+      "id": "S009",
+      "name": "관도",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "관도(官渡)",
+        "진류-업축"
+      ],
+      "render_x": 2740,
+      "render_y": 886,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "진류 서쪽 중원 평야; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S010": {
+      "id": "S010",
+      "name": "백마진",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "백마진(白馬津)",
+        "복양-업동부"
+      ],
+      "render_x": 2880,
+      "render_y": 732,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "복양 북쪽 황하 옛 수계 도하지점; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S011": {
+      "id": "S011",
+      "name": "연진",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "연진(延津)",
+        "진류-업남부"
+      ],
+      "render_x": 2800,
+      "render_y": 788,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "진류 북쪽 황하 수계 도하; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S012": {
+      "id": "S012",
+      "name": "오소",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "오소(烏巢)",
+        "관도 후방"
+      ],
+      "render_x": 2760,
+      "render_y": 842,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "관도 북쪽 평야의 후방 지점; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S013": {
+      "id": "S013",
+      "name": "박망",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "박망(博望)",
+        "완-양양"
+      ],
+      "render_x": 2604,
+      "render_y": 1074,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "완-양양 사이 남양분지 남쪽 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S014": {
+      "id": "S014",
+      "name": "번성",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "번성(樊城)",
+        "양양 북안"
+      ],
+      "render_x": 2568,
+      "render_y": 1048,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "양양 북쪽 한수 북안; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S015": {
+      "id": "S015",
+      "name": "하구",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "하구(夏口)",
+        "강릉-강동"
+      ],
+      "render_x": 2762,
+      "render_y": 1356,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "한수 하구 장강 북안 접점; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S016": {
+      "id": "S016",
+      "name": "적벽",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "적벽(赤壁)",
+        "장강 중류"
+      ],
+      "render_x": 2580,
+      "render_y": 1344,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "장강 중류 강릉 하류 남안; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S017": {
+      "id": "S017",
+      "name": "유수구",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "유수구(濡須口)",
+        "합비-장강"
+      ],
+      "render_x": 3100,
+      "render_y": 1300,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "합비 남쪽 유수 수계-장강 합류부; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S018": {
+      "id": "S018",
+      "name": "채석",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "채석(采石)",
+        "말릉-강북"
+      ],
+      "render_x": 3200,
+      "render_y": 1282,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "말릉 서남쪽 장강 남안 나루; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S019": {
+      "id": "S019",
+      "name": "계교",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "계교(界橋)",
+        "기주 중부"
+      ],
+      "render_x": 2796,
+      "render_y": 640,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "업 북쪽 기주 평야 하천 횡단; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S020": {
+      "id": "S020",
+      "name": "반하",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "반하(磐河)",
+        "기주 북동"
+      ],
+      "render_x": 2900,
+      "render_y": 532,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "기주 북동쪽 하천 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S021": {
+      "id": "S021",
+      "name": "백랑산",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "백랑산(白狼山)",
+        "요서"
+      ],
+      "render_x": 3114,
+      "render_y": 344,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "요서 산지 남쪽 연안 통로; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S022": {
+      "id": "S022",
+      "name": "진창",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "진창(陳倉)",
+        "장안-량주"
+      ],
+      "render_x": 2088,
+      "render_y": 848,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "관중 서단 위수 계곡; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S023": {
+      "id": "S023",
+      "name": "산관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "산관(散關)",
+        "진창-한중"
+      ],
+      "render_x": 2062,
+      "render_y": 926,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "진창 남쪽 진령 산길 입구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S024": {
+      "id": "S024",
+      "name": "자오곡 북구",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "자오곡 북구(子午谷北口)",
+        "장안-한중"
+      ],
+      "render_x": 2228,
+      "render_y": 946,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "장안 남쪽 진령 계곡 북구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S025": {
+      "id": "S025",
+      "name": "포야곡",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "포야곡(褒斜道)",
+        "한중-관중"
+      ],
+      "render_x": 2016,
+      "render_y": 1032,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "한중 북서쪽 포야곡 계곡 출입구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S026": {
+      "id": "S026",
+      "name": "검각",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "검각(劍閣)",
+        "재동-한중"
+      ],
+      "render_x": 1872,
+      "render_y": 1186,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "재동 북동쪽 검문산 분지 입구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S027": {
+      "id": "S027",
+      "name": "양평관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "양평관(陽平關)",
+        "남정-재동"
+      ],
+      "render_x": 1936,
+      "render_y": 1102,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "한중 서쪽 계곡 관문; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S028": {
+      "id": "S028",
+      "name": "가맹관",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "가맹관(葭萌關)",
+        "재동-강주축"
+      ],
+      "render_x": 1908,
+      "render_y": 1142,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "검각 북쪽 가릉강 계곡; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S029": {
+      "id": "S029",
+      "name": "어복",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "어복(魚復)",
+        "강주-형주"
+      ],
+      "render_x": 2008,
+      "render_y": 1412,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "강주 하류 장강 협곡 서단; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S030": {
+      "id": "S030",
+      "name": "삼협동구",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "삼협동구(三峽東口)",
+        "서릉-강주"
+      ],
+      "render_x": 2108,
+      "render_y": 1372,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "의창 서쪽 삼협 동단 협곡 출구; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S031": {
+      "id": "S031",
+      "name": "소패권",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "소패권(小沛圈)",
+        "팽성-초"
+      ],
+      "render_x": 3060,
+      "render_y": 948,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "팽성 서북쪽 소패 평야; 새 배경 수동 배치·시각 검수. 도화 지형 추정이며 고대 유적 정밀 GIS 인증은 아님."
+    },
+    "S032": {
+      "id": "S032",
+      "name": "광릉나루",
+      "kind": "STRATEGIC",
+      "aliases": [
+        "광릉나루(廣陵津)",
+        "광릉-말릉"
+      ],
+      "render_x": 3186,
+      "render_y": 1178,
+      "render_status": "REGION_VERIFIED",
+      "region_key": "전략지점",
+      "label_offset_x": 0,
+      "label_offset_y": 36,
+      "locked": false,
+      "anchor": false,
+      "updated_at": "2026-10-05T01:00:00Z",
+      "review_note": "광릉 C031 좌표 이동에 따른 나루 상대 위치 보정. 기존 도시와의 오프셋 유지."
+    }
+  },
+  "routes": {
+    "R001": {
+      "route_id": "R001",
+      "from": "C002",
+      "to": "C003",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2240,
+          838
+        ],
+        [
+          2388,
+          850
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R002": {
+      "route_id": "R002",
+      "from": "C003",
+      "to": "C001",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2388,
+          850
+        ],
+        [
+          2560,
+          880
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R003": {
+      "route_id": "R003",
+      "from": "C001",
+      "to": "C004",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2560,
+          880
+        ],
+        [
+          2620,
+          760
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R004": {
+      "route_id": "R004",
+      "from": "C003",
+      "to": "C005",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2388,
+          850
+        ],
+        [
+          2352,
+          792
+        ],
+        [
+          2416,
+          774
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R005": {
+      "route_id": "R005",
+      "from": "C005",
+      "to": "C004",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2416,
+          774
+        ],
+        [
+          2620,
+          760
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R006": {
+      "route_id": "R006",
+      "from": "C006",
+      "to": "C007",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2700,
+          976
+        ],
+        [
+          2832,
+          1110
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R007": {
+      "route_id": "R007",
+      "from": "C006",
+      "to": "C008",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2700,
+          976
+        ],
+        [
+          2840,
+          1026
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R008": {
+      "route_id": "R008",
+      "from": "C008",
+      "to": "C009",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2840,
+          1026
+        ],
+        [
+          2960,
+          1010
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R009": {
+      "route_id": "R009",
+      "from": "C009",
+      "to": "C010",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2960,
+          1010
+        ],
+        [
+          2948,
+          930
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R010": {
+      "route_id": "R010",
+      "from": "C007",
+      "to": "C008",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2832,
+          1110
+        ],
+        [
+          2840,
+          1026
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R011": {
+      "route_id": "R011",
+      "from": "C008",
+      "to": "C010",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2840,
+          1026
+        ],
+        [
+          2948,
+          930
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R012": {
+      "route_id": "R012",
+      "from": "C011",
+      "to": "C015",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2800,
+          708
+        ],
+        [
+          2690,
+          562
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R013": {
+      "route_id": "R013",
+      "from": "C015",
+      "to": "C012",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2690,
+          562
+        ],
+        [
+          2848,
+          588
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R014": {
+      "route_id": "R014",
+      "from": "C012",
+      "to": "C014",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2848,
+          588
+        ],
+        [
+          2746,
+          580
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R015": {
+      "route_id": "R015",
+      "from": "C014",
+      "to": "C016",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2746,
+          580
+        ],
+        [
+          2770,
+          468
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R016": {
+      "route_id": "R016",
+      "from": "C012",
+      "to": "C017",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2848,
+          588
+        ],
+        [
+          2920,
+          500
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R017": {
+      "route_id": "R017",
+      "from": "C017",
+      "to": "C013",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2920,
+          500
+        ],
+        [
+          3000,
+          530
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R018": {
+      "route_id": "R018",
+      "from": "C013",
+      "to": "C016",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3000,
+          530
+        ],
+        [
+          2770,
+          468
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R019": {
+      "route_id": "R019",
+      "from": "C011",
+      "to": "C012",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2800,
+          708
+        ],
+        [
+          2848,
+          588
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R020": {
+      "route_id": "R020",
+      "from": "C018",
+      "to": "C022",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2780,
+          886
+        ],
+        [
+          2960,
+          876
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R021": {
+      "route_id": "R021",
+      "from": "C022",
+      "to": "C020",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2960,
+          876
+        ],
+        [
+          3024,
+          868
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R022": {
+      "route_id": "R022",
+      "from": "C020",
+      "to": "C019",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3024,
+          868
+        ],
+        [
+          2960,
+          800
+        ],
+        [
+          2872,
+          762
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R023": {
+      "route_id": "R023",
+      "from": "C019",
+      "to": "C021",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2872,
+          762
+        ],
+        [
+          3060,
+          722
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R024": {
+      "route_id": "R024",
+      "from": "C021",
+      "to": "C023",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3060,
+          722
+        ],
+        [
+          3120,
+          810
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R025": {
+      "route_id": "R025",
+      "from": "C022",
+      "to": "C019",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2960,
+          876
+        ],
+        [
+          2872,
+          762
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R026": {
+      "route_id": "R026",
+      "from": "C020",
+      "to": "C023",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3024,
+          868
+        ],
+        [
+          3120,
+          810
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R027": {
+      "route_id": "R027",
+      "from": "C027",
+      "to": "C028",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3030,
+          652
+        ],
+        [
+          3180,
+          746
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R028": {
+      "route_id": "R028",
+      "from": "C028",
+      "to": "C024",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3180,
+          746
+        ],
+        [
+          3220,
+          754
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R029": {
+      "route_id": "R029",
+      "from": "C024",
+      "to": "C025",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3220,
+          754
+        ],
+        [
+          3256,
+          692
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R030": {
+      "route_id": "R030",
+      "from": "C025",
+      "to": "C026",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3256,
+          692
+        ],
+        [
+          3360,
+          642
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R031": {
+      "route_id": "R031",
+      "from": "C028",
+      "to": "C025",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3180,
+          746
+        ],
+        [
+          3256,
+          692
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R032": {
+      "route_id": "R032",
+      "from": "C029",
+      "to": "C030",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3100,
+          1000
+        ],
+        [
+          3220,
+          1008
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R033": {
+      "route_id": "R033",
+      "from": "C030",
+      "to": "C033",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3220,
+          1008
+        ],
+        [
+          3200,
+          948
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R034": {
+      "route_id": "R034",
+      "from": "C033",
+      "to": "C032",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3200,
+          948
+        ],
+        [
+          3176,
+          894
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R035": {
+      "route_id": "R035",
+      "from": "C030",
+      "to": "C031",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3220,
+          1008
+        ],
+        [
+          3200,
+          1160
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R036": {
+      "route_id": "R036",
+      "from": "C032",
+      "to": "C031",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3176,
+          894
+        ],
+        [
+          3176,
+          1112
+        ],
+        [
+          3200,
+          1160
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R037": {
+      "route_id": "R037",
+      "from": "C035",
+      "to": "C034",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2600,
+          1026
+        ],
+        [
+          2570,
+          1128
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R038": {
+      "route_id": "R038",
+      "from": "C034",
+      "to": "C036",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2570,
+          1128
+        ],
+        [
+          2520,
+          1286
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R039": {
+      "route_id": "R039",
+      "from": "C036",
+      "to": "C037",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2520,
+          1286
+        ],
+        [
+          2760,
+          1264
+        ],
+        [
+          2824,
+          1232
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R040": {
+      "route_id": "R040",
+      "from": "C036",
+      "to": "C038",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2520,
+          1286
+        ],
+        [
+          2448,
+          1320
+        ],
+        [
+          2440,
+          1496
+        ],
+        [
+          2488,
+          1560
+        ],
+        [
+          2594,
+          1620
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R041": {
+      "route_id": "R041",
+      "from": "C038",
+      "to": "C039",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2594,
+          1620
+        ],
+        [
+          2488,
+          1560
+        ],
+        [
+          2440,
+          1470
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R042": {
+      "route_id": "R042",
+      "from": "C038",
+      "to": "C040",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2594,
+          1620
+        ],
+        [
+          2512,
+          1616
+        ],
+        [
+          2416,
+          1672
+        ],
+        [
+          2384,
+          1720
+        ],
+        [
+          2400,
+          1752
+        ],
+        [
+          2420,
+          1740
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R043": {
+      "route_id": "R043",
+      "from": "C040",
+      "to": "C041",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2420,
+          1740
+        ],
+        [
+          2400,
+          1760
+        ],
+        [
+          2448,
+          1800
+        ],
+        [
+          2600,
+          1864
+        ],
+        [
+          2640,
+          1800
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R044": {
+      "route_id": "R044",
+      "from": "C039",
+      "to": "C040",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2440,
+          1470
+        ],
+        [
+          2448,
+          1624
+        ],
+        [
+          2384,
+          1712
+        ],
+        [
+          2400,
+          1752
+        ],
+        [
+          2420,
+          1740
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R045": {
+      "route_id": "R045",
+      "from": "C042",
+      "to": "C043",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3030,
+          1154
+        ],
+        [
+          3080,
+          1244
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R046": {
+      "route_id": "R046",
+      "from": "C043",
+      "to": "C044",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3080,
+          1244
+        ],
+        [
+          3000,
+          1344
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R047": {
+      "route_id": "R047",
+      "from": "C044",
+      "to": "C045",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3000,
+          1344
+        ],
+        [
+          3080,
+          1320
+        ],
+        [
+          3200,
+          1224
+        ],
+        [
+          3320,
+          1288
+        ],
+        [
+          3280,
+          1414
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R048": {
+      "route_id": "R048",
+      "from": "C045",
+      "to": "C046",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3280,
+          1414
+        ],
+        [
+          3292,
+          1346
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R049": {
+      "route_id": "R049",
+      "from": "C046",
+      "to": "C047",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3292,
+          1346
+        ],
+        [
+          3328,
+          1400
+        ],
+        [
+          3440,
+          1400
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R050": {
+      "route_id": "R050",
+      "from": "C047",
+      "to": "C048",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3440,
+          1400
+        ],
+        [
+          3400,
+          1520
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R051": {
+      "route_id": "R051",
+      "from": "C044",
+      "to": "C049",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3000,
+          1344
+        ],
+        [
+          3080,
+          1320
+        ],
+        [
+          3200,
+          1224
+        ],
+        [
+          3320,
+          1288
+        ],
+        [
+          3168,
+          1432
+        ],
+        [
+          3016,
+          1440
+        ],
+        [
+          2860,
+          1580
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R052": {
+      "route_id": "R052",
+      "from": "C049",
+      "to": "C045",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2860,
+          1580
+        ],
+        [
+          3016,
+          1440
+        ],
+        [
+          3280,
+          1414
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R053": {
+      "route_id": "R053",
+      "from": "C050",
+      "to": "C054",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1724,
+          1252
+        ],
+        [
+          1760,
+          1208
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R054": {
+      "route_id": "R054",
+      "from": "C054",
+      "to": "C051",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1760,
+          1208
+        ],
+        [
+          1830,
+          1164
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R055": {
+      "route_id": "R055",
+      "from": "C051",
+      "to": "C052",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1830,
+          1164
+        ],
+        [
+          2048,
+          1080
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R056": {
+      "route_id": "R056",
+      "from": "C050",
+      "to": "C055",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1724,
+          1252
+        ],
+        [
+          1684,
+          1326
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R057": {
+      "route_id": "R057",
+      "from": "C055",
+      "to": "C053",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1684,
+          1326
+        ],
+        [
+          1600,
+          1400
+        ],
+        [
+          1504,
+          1384
+        ],
+        [
+          1656,
+          1528
+        ],
+        [
+          1816,
+          1520
+        ],
+        [
+          1920,
+          1474
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R058": {
+      "route_id": "R058",
+      "from": "C053",
+      "to": "C052",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1920,
+          1474
+        ],
+        [
+          1928,
+          1336
+        ],
+        [
+          2008,
+          1184
+        ],
+        [
+          2016,
+          1104
+        ],
+        [
+          2048,
+          1080
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R059": {
+      "route_id": "R059",
+      "from": "C053",
+      "to": "C056",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1920,
+          1474
+        ],
+        [
+          1624,
+          1768
+        ],
+        [
+          1530,
+          1810
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R060": {
+      "route_id": "R060",
+      "from": "C056",
+      "to": "C057",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1530,
+          1810
+        ],
+        [
+          1512,
+          1768
+        ],
+        [
+          1384,
+          1792
+        ],
+        [
+          1296,
+          1656
+        ],
+        [
+          1140,
+          1774
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R061": {
+      "route_id": "R061",
+      "from": "C058",
+      "to": "C059",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1730,
+          376
+        ],
+        [
+          1820,
+          638
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R062": {
+      "route_id": "R062",
+      "from": "C059",
+      "to": "C060",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1820,
+          638
+        ],
+        [
+          1824,
+          688
+        ],
+        [
+          1914,
+          754
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R063": {
+      "route_id": "R063",
+      "from": "C060",
+      "to": "C061",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1914,
+          754
+        ],
+        [
+          2044,
+          852
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R064": {
+      "route_id": "R064",
+      "from": "C061",
+      "to": "C062",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2044,
+          852
+        ],
+        [
+          2168,
+          728
+        ],
+        [
+          2160,
+          660
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R065": {
+      "route_id": "R065",
+      "from": "C061",
+      "to": "C063",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2044,
+          852
+        ],
+        [
+          1978,
+          946
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R066": {
+      "route_id": "R066",
+      "from": "C064",
+      "to": "C065",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2480,
+          572
+        ],
+        [
+          2480,
+          656
+        ],
+        [
+          2560,
+          740
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R067": {
+      "route_id": "R067",
+      "from": "C064",
+      "to": "C067",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2480,
+          572
+        ],
+        [
+          2336,
+          628
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R068": {
+      "route_id": "R068",
+      "from": "C064",
+      "to": "C066",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2480,
+          572
+        ],
+        [
+          2410,
+          430
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R069": {
+      "route_id": "R069",
+      "from": "C067",
+      "to": "C068",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2336,
+          628
+        ],
+        [
+          2288,
+          576
+        ],
+        [
+          2288,
+          536
+        ],
+        [
+          2100,
+          338
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R070": {
+      "route_id": "R070",
+      "from": "C066",
+      "to": "C068",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2410,
+          430
+        ],
+        [
+          2168,
+          384
+        ],
+        [
+          2100,
+          338
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R071": {
+      "route_id": "R071",
+      "from": "C069",
+      "to": "C070",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2940,
+          336
+        ],
+        [
+          2850,
+          412
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R072": {
+      "route_id": "R072",
+      "from": "C069",
+      "to": "C071",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2940,
+          336
+        ],
+        [
+          3020,
+          264
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R073": {
+      "route_id": "R073",
+      "from": "C069",
+      "to": "C072",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2940,
+          336
+        ],
+        [
+          3140,
+          366
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R074": {
+      "route_id": "R074",
+      "from": "C072",
+      "to": "C073",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3140,
+          366
+        ],
+        [
+          3256,
+          352
+        ],
+        [
+          3400,
+          286
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R075": {
+      "route_id": "R075",
+      "from": "C073",
+      "to": "C074",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3400,
+          286
+        ],
+        [
+          3592,
+          336
+        ],
+        [
+          3660,
+          328
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R076": {
+      "route_id": "R076",
+      "from": "C071",
+      "to": "C072",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3020,
+          264
+        ],
+        [
+          3140,
+          366
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R077": {
+      "route_id": "R077",
+      "from": "C075",
+      "to": "C076",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2740,
+          2002
+        ],
+        [
+          2480,
+          2008
+        ],
+        [
+          2404,
+          1960
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R078": {
+      "route_id": "R078",
+      "from": "C076",
+      "to": "C078",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2404,
+          1960
+        ],
+        [
+          2328,
+          2032
+        ],
+        [
+          2200,
+          2088
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R079": {
+      "route_id": "R079",
+      "from": "C078",
+      "to": "C077",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2200,
+          2088
+        ],
+        [
+          2112,
+          2032
+        ],
+        [
+          1976,
+          2032
+        ],
+        [
+          1878,
+          2120
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R080": {
+      "route_id": "R080",
+      "from": "C077",
+      "to": "C079",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1878,
+          2120
+        ],
+        [
+          1800,
+          2272
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R081": {
+      "route_id": "R081",
+      "from": "C001",
+      "to": "C006",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2560,
+          880
+        ],
+        [
+          2700,
+          976
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R082": {
+      "route_id": "R082",
+      "from": "C001",
+      "to": "C018",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2560,
+          880
+        ],
+        [
+          2780,
+          886
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R083": {
+      "route_id": "R083",
+      "from": "C004",
+      "to": "C011",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2620,
+          760
+        ],
+        [
+          2800,
+          708
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R084": {
+      "route_id": "R084",
+      "from": "C005",
+      "to": "C064",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2416,
+          774
+        ],
+        [
+          2480,
+          572
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R085": {
+      "route_id": "R085",
+      "from": "C002",
+      "to": "C062",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2240,
+          838
+        ],
+        [
+          2160,
+          720
+        ],
+        [
+          2160,
+          660
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R086": {
+      "route_id": "R086",
+      "from": "C002",
+      "to": "C052",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2240,
+          838
+        ],
+        [
+          2216,
+          904
+        ],
+        [
+          2048,
+          1080
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R087": {
+      "route_id": "R087",
+      "from": "C006",
+      "to": "C018",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2700,
+          976
+        ],
+        [
+          2780,
+          886
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R088": {
+      "route_id": "R088",
+      "from": "C006",
+      "to": "C035",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2700,
+          976
+        ],
+        [
+          2600,
+          1026
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R089": {
+      "route_id": "R089",
+      "from": "C007",
+      "to": "C042",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2832,
+          1110
+        ],
+        [
+          3030,
+          1154
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R090": {
+      "route_id": "R090",
+      "from": "C010",
+      "to": "C029",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2948,
+          930
+        ],
+        [
+          3100,
+          1000
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R091": {
+      "route_id": "R091",
+      "from": "C010",
+      "to": "C018",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2948,
+          930
+        ],
+        [
+          2780,
+          886
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R092": {
+      "route_id": "R092",
+      "from": "C011",
+      "to": "C019",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2800,
+          708
+        ],
+        [
+          2872,
+          762
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R093": {
+      "route_id": "R093",
+      "from": "C011",
+      "to": "C070",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2800,
+          708
+        ],
+        [
+          2850,
+          412
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R094": {
+      "route_id": "R094",
+      "from": "C012",
+      "to": "C027",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2848,
+          588
+        ],
+        [
+          3030,
+          652
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R095": {
+      "route_id": "R095",
+      "from": "C013",
+      "to": "C027",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3000,
+          530
+        ],
+        [
+          3030,
+          652
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R096": {
+      "route_id": "R096",
+      "from": "C019",
+      "to": "C027",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2872,
+          762
+        ],
+        [
+          2920,
+          704
+        ],
+        [
+          3030,
+          652
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R097": {
+      "route_id": "R097",
+      "from": "C023",
+      "to": "C028",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3120,
+          810
+        ],
+        [
+          3180,
+          746
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R098": {
+      "route_id": "R098",
+      "from": "C023",
+      "to": "C032",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3120,
+          810
+        ],
+        [
+          3176,
+          894
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R099": {
+      "route_id": "R099",
+      "from": "C020",
+      "to": "C029",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3024,
+          868
+        ],
+        [
+          3100,
+          1000
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R100": {
+      "route_id": "R100",
+      "from": "C027",
+      "to": "C029",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3030,
+          652
+        ],
+        [
+          3056,
+          896
+        ],
+        [
+          3100,
+          1000
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R101": {
+      "route_id": "R101",
+      "from": "C028",
+      "to": "C032",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3180,
+          746
+        ],
+        [
+          3160,
+          792
+        ],
+        [
+          3176,
+          894
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R102": {
+      "route_id": "R102",
+      "from": "C033",
+      "to": "C031",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3200,
+          948
+        ],
+        [
+          3200,
+          1160
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R103": {
+      "route_id": "R103",
+      "from": "C035",
+      "to": "C042",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2600,
+          1026
+        ],
+        [
+          2856,
+          1048
+        ],
+        [
+          3030,
+          1154
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R104": {
+      "route_id": "R104",
+      "from": "C036",
+      "to": "C049",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2520,
+          1286
+        ],
+        [
+          2560,
+          1320
+        ],
+        [
+          2720,
+          1344
+        ],
+        [
+          2860,
+          1580
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R105": {
+      "route_id": "R105",
+      "from": "C041",
+      "to": "C049",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2640,
+          1800
+        ],
+        [
+          2860,
+          1580
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R106": {
+      "route_id": "R106",
+      "from": "C042",
+      "to": "C029",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3030,
+          1154
+        ],
+        [
+          3100,
+          1000
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R107": {
+      "route_id": "R107",
+      "from": "C031",
+      "to": "C046",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3200,
+          1160
+        ],
+        [
+          3208,
+          1200
+        ],
+        [
+          3320,
+          1288
+        ],
+        [
+          3292,
+          1346
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R108": {
+      "route_id": "R108",
+      "from": "C048",
+      "to": "C075",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3400,
+          1520
+        ],
+        [
+          3360,
+          1560
+        ],
+        [
+          3176,
+          1600
+        ],
+        [
+          2896,
+          1888
+        ],
+        [
+          2740,
+          2002
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R109": {
+      "route_id": "R109",
+      "from": "C049",
+      "to": "C075",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2860,
+          1580
+        ],
+        [
+          2888,
+          1864
+        ],
+        [
+          2740,
+          2002
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R110": {
+      "route_id": "R110",
+      "from": "C052",
+      "to": "C063",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2048,
+          1080
+        ],
+        [
+          1978,
+          946
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R111": {
+      "route_id": "R111",
+      "from": "C052",
+      "to": "C002",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2048,
+          1080
+        ],
+        [
+          2200,
+          928
+        ],
+        [
+          2240,
+          838
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R112": {
+      "route_id": "R112",
+      "from": "C053",
+      "to": "C037",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          1920,
+          1474
+        ],
+        [
+          2104,
+          1472
+        ],
+        [
+          2184,
+          1424
+        ],
+        [
+          2240,
+          1424
+        ],
+        [
+          2400,
+          1256
+        ],
+        [
+          2776,
+          1256
+        ],
+        [
+          2824,
+          1232
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R113": {
+      "route_id": "R113",
+      "from": "C061",
+      "to": "C002",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2044,
+          852
+        ],
+        [
+          2240,
+          838
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R114": {
+      "route_id": "R114",
+      "from": "C062",
+      "to": "C005",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2160,
+          660
+        ],
+        [
+          2416,
+          774
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R115": {
+      "route_id": "R115",
+      "from": "C064",
+      "to": "C015",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2480,
+          572
+        ],
+        [
+          2520,
+          528
+        ],
+        [
+          2632,
+          528
+        ],
+        [
+          2690,
+          562
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R116": {
+      "route_id": "R116",
+      "from": "C065",
+      "to": "C011",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2560,
+          740
+        ],
+        [
+          2800,
+          708
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R117": {
+      "route_id": "R117",
+      "from": "C070",
+      "to": "C016",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2850,
+          412
+        ],
+        [
+          2770,
+          468
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R118": {
+      "route_id": "R118",
+      "from": "C074",
+      "to": "C026",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3660,
+          328
+        ],
+        [
+          3680,
+          344
+        ],
+        [
+          3576,
+          416
+        ],
+        [
+          3472,
+          568
+        ],
+        [
+          3360,
+          642
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R119": {
+      "route_id": "R119",
+      "from": "C001",
+      "to": "C011",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          2560,
+          880
+        ],
+        [
+          2688,
+          752
+        ],
+        [
+          2800,
+          708
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R120": {
+      "route_id": "R120",
+      "from": "C043",
+      "to": "C046",
+      "medium": "land",
+      "visual_waypoints": [
+        [
+          3080,
+          1244
+        ],
+        [
+          3200,
+          1224
+        ],
+        [
+          3272,
+          1248
+        ],
+        [
+          3320,
+          1288
+        ],
+        [
+          3292,
+          1346
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R121": {
+      "route_id": "R121",
+      "from": "C001",
+      "to": "C004",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2560,
+          880
+        ],
+        [
+          2568,
+          800
+        ],
+        [
+          2620,
+          760
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R122": {
+      "route_id": "R122",
+      "from": "C019",
+      "to": "C027",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2872,
+          762
+        ],
+        [
+          2944,
+          704
+        ],
+        [
+          3040,
+          696
+        ],
+        [
+          3030,
+          652
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R123": {
+      "route_id": "R123",
+      "from": "C036",
+      "to": "C037",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2520,
+          1286
+        ],
+        [
+          2496,
+          1328
+        ],
+        [
+          2704,
+          1360
+        ],
+        [
+          2816,
+          1304
+        ],
+        [
+          2824,
+          1232
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R124": {
+      "route_id": "R124",
+      "from": "C036",
+      "to": "C049",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2520,
+          1286
+        ],
+        [
+          2496,
+          1328
+        ],
+        [
+          2624,
+          1360
+        ],
+        [
+          2720,
+          1360
+        ],
+        [
+          2864,
+          1312
+        ],
+        [
+          2984,
+          1392
+        ],
+        [
+          2944,
+          1480
+        ],
+        [
+          2904,
+          1496
+        ],
+        [
+          2896,
+          1592
+        ],
+        [
+          2860,
+          1580
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R125": {
+      "route_id": "R125",
+      "from": "C049",
+      "to": "C046",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2860,
+          1580
+        ],
+        [
+          2896,
+          1592
+        ],
+        [
+          2904,
+          1496
+        ],
+        [
+          3160,
+          1264
+        ],
+        [
+          3264,
+          1256
+        ],
+        [
+          3296,
+          1288
+        ],
+        [
+          3360,
+          1272
+        ],
+        [
+          3376,
+          1296
+        ],
+        [
+          3344,
+          1336
+        ],
+        [
+          3292,
+          1346
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R126": {
+      "route_id": "R126",
+      "from": "C046",
+      "to": "C047",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          3292,
+          1346
+        ],
+        [
+          3344,
+          1376
+        ],
+        [
+          3392,
+          1352
+        ],
+        [
+          3440,
+          1400
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R127": {
+      "route_id": "R127",
+      "from": "C031",
+      "to": "C046",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          3200,
+          1160
+        ],
+        [
+          3216,
+          1256
+        ],
+        [
+          3376,
+          1288
+        ],
+        [
+          3336,
+          1344
+        ],
+        [
+          3292,
+          1346
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R128": {
+      "route_id": "R128",
+      "from": "C053",
+      "to": "C037",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          1920,
+          1474
+        ],
+        [
+          2024,
+          1440
+        ],
+        [
+          2120,
+          1368
+        ],
+        [
+          2184,
+          1360
+        ],
+        [
+          2304,
+          1256
+        ],
+        [
+          2376,
+          1248
+        ],
+        [
+          2496,
+          1328
+        ],
+        [
+          2704,
+          1360
+        ],
+        [
+          2816,
+          1304
+        ],
+        [
+          2824,
+          1232
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R129": {
+      "route_id": "R129",
+      "from": "C043",
+      "to": "C042",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          3080,
+          1244
+        ],
+        [
+          3144,
+          1264
+        ],
+        [
+          3030,
+          1154
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R130": {
+      "route_id": "R130",
+      "from": "C075",
+      "to": "C076",
+      "medium": "river",
+      "visual_waypoints": [
+        [
+          2740,
+          2002
+        ],
+        [
+          2744,
+          2040
+        ],
+        [
+          2680,
+          2056
+        ],
+        [
+          2568,
+          1976
+        ],
+        [
+          2480,
+          1960
+        ],
+        [
+          2384,
+          1984
+        ],
+        [
+          2404,
+          1960
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성.",
+      "render_status": "REGION_VERIFIED"
+    },
+    "R131": {
+      "route_id": "R131",
+      "from": "C078",
+      "to": "C077",
+      "medium": "sea",
+      "visual_waypoints": [
+        [
+          2200,
+          2088
+        ],
+        [
+          2056,
+          2056
+        ],
+        [
+          1928,
+          2168
+        ],
+        [
+          1878,
+          2120
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성. 도시 항구 접근을 첫/마지막 구간으로 표시; 세부 해안 회랑은 후속 검수 대상.",
+      "render_status": "REGION_VERIFIED",
+      "visual_land_access": [
+        0,
+        2
+      ]
+    },
+    "R132": {
+      "route_id": "R132",
+      "from": "C048",
+      "to": "C075",
+      "medium": "sea",
+      "visual_waypoints": [
+        [
+          3400,
+          1520
+        ],
+        [
+          3480,
+          1520
+        ],
+        [
+          3560,
+          1616
+        ],
+        [
+          3408,
+          1792
+        ],
+        [
+          3408,
+          1824
+        ],
+        [
+          3288,
+          1920
+        ],
+        [
+          3312,
+          1960
+        ],
+        [
+          3288,
+          1984
+        ],
+        [
+          3176,
+          1984
+        ],
+        [
+          3104,
+          2048
+        ],
+        [
+          2992,
+          2024
+        ],
+        [
+          2888,
+          2064
+        ],
+        [
+          2740,
+          2002
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성. 도시 항구 접근을 첫/마지막 구간으로 표시; 세부 해안 회랑은 후속 검수 대상.",
+      "render_status": "REGION_VERIFIED",
+      "visual_land_access": [
+        0,
+        11
+      ]
+    },
+    "R133": {
+      "route_id": "R133",
+      "from": "C026",
+      "to": "C074",
+      "medium": "sea",
+      "visual_waypoints": [
+        [
+          3360,
+          642
+        ],
+        [
+          3416,
+          584
+        ],
+        [
+          3416,
+          520
+        ],
+        [
+          3528,
+          464
+        ],
+        [
+          3660,
+          328
+        ]
+      ],
+      "review_note": "M1.7 새 4096×2304 지도 기준 기본 도로망 자동 보정. 기존 route_id/from/to/medium 유지; 도시 표시좌표에 맞춰 waypoint 재생성. 도시 항구 접근을 첫/마지막 구간으로 표시; 세부 해안 회랑은 후속 검수 대상.",
+      "render_status": "REGION_VERIFIED",
+      "visual_land_access": [
+        0,
+        3
+      ]
+    }
+  }
+}
