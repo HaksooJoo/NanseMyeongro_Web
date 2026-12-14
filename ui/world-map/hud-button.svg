@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs><linearGradient id="metal" x2=".15" y2="1"><stop stop-color="#f0d298"/><stop offset=".5" stop-color="#8d734b"/><stop offset="1" stop-color="#b69458"/></linearGradient></defs>
+ <path d="M6 1.5h36l4.5 4.5v36L42 46.5H6L1.5 42V6z" fill="none" stroke="#041219" stroke-width="3"/>
+ <path d="M6 1.5h36l4.5 4.5v36L42 46.5H6L1.5 42V6z" fill="none" stroke="url(#metal)" stroke-width="1.15"/>
+</svg>

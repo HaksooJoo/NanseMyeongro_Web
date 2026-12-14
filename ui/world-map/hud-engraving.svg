@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 72">
+  <defs><pattern id="wave" width="60" height="36" patternUnits="userSpaceOnUse">
+    <path d="M-30 34Q-15 10 0 34Q15 10 30 34Q45 10 60 34M-30 38Q-15 14 0 38Q15 14 30 38Q45 14 60 38M0 16Q15-8 30 16Q45-8 60 16M0 20Q15-4 30 20Q45-4 60 20" fill="none" stroke="#b8a47a" stroke-opacity=".095" stroke-width=".65"/>
+  </pattern></defs>
+  <path d="M0 0h180v72H0z" fill="url(#wave)"/>
+</svg>
